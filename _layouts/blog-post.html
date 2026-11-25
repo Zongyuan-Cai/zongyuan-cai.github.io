@@ -1,0 +1,11 @@
+---
+layout: site
+---
+<div class="blog-page">
+  <p class="back-link"><a href="{{ '/blog/' | relative_url }}"><span aria-hidden="true">← </span><span data-i18n="allPosts">All posts</span></a></p>
+  <article lang="{{ page.lang | escape }}">
+    <h1>{{ page.title | escape }}</h1>
+    <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y-%m-%d' }}</time>
+    <div class="post-content">{{ content }}</div>
+  </article>
+</div>
