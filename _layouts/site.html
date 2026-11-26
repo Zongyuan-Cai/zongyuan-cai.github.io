@@ -11,6 +11,10 @@
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <title>{{ document_title | escape }}</title>
+  {% if page.math %}
+  <script>window.MathJax = { options: { enableMenu: false } };</script>
+  <script defer src="{{ '/assets/vendor/mathjax-3.2.2/tex-svg-full.js' | relative_url }}"></script>
+  {% endif %}
   <style>
     :root {
       --ink:#354353;
@@ -92,6 +96,8 @@
     .blog-page { grid-column:1 / -1; width:100%; max-width:760px; min-width:0; }
     .blog-page h1 { margin-bottom:20px; }
     .post-content { margin-top:24px; }
+    .post-content .motivation strong { font:600 clamp(48px,6vw,54px)/1.25 var(--heading-font); color:var(--accent-dark); }
+    .post-content mjx-container[display="true"] { max-width:100%; overflow-x:auto; overflow-y:hidden; padding:4px 0; }
     .post-content img { max-width:100%; height:auto; }
     .post-content pre { padding:12px; overflow-x:auto; white-space:pre; }
     #education,#contact { grid-column:auto; }
