@@ -1,5 +1,5 @@
 ---
-title: "Transformer 中的归一化"
+title: "归一化normalization"
 description: "从 Post-Norm 到 Pre-Norm，从 LayerNorm 到 RMSNorm。"
 math: true
 ---
